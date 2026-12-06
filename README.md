@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CM You Games Selection Website (React + Node)
 
 ## Run
@@ -12,3 +13,7 @@ That file lives on the SERVER only. It is never sent to the browser.
 Details are returned only after the correct passcode is entered at the lock.
 Deploy on any Node host (Render, Railway, a VPS). Static-only hosts
 (GitHub Pages, plain Netlify) cannot keep the data hidden.
+=======
+# cm-games-verification
+This is the Website for CM Games CNIC Verification 
+>>>>>>> 25930860aa60e2a626802aefe98b975ae9904094
