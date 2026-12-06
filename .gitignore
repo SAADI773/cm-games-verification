@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+dist/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# private student data (CNICs, phone numbers)
+data/student.json
+*.xlsx
+*.xls
+*.csv
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
